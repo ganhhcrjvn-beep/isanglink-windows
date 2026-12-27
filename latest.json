@@ -1,10 +1,10 @@
 {
-    "version":  "4.0.12",
-    "notes":  "SangLink v4.0.12: Tam dung giai ma MJPEG tren WebView2 chi khi thu gon han xuong khay he thong (giam CPU ve ~0-1% luc an khay, mo lai la full FPS tuc thi).",
-    "patch_url":  "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v4.0.12/SangLink-Patch-v4.0.12.zip",
-    "patch_sha256":  "c63ee9333f349af998e33db5750c969bf67dcd85ccac5c0be3eb213537294e71",
-    "patch_size_mb":  82.46,
-    "full_url":  "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v4.0.12/SangLink-Setup-v4.0.12.zip",
-    "full_sha256":  "f0bbdb6660e5585b92480cf1c2f11466f2a671eff3cf3495bd9a78a6b46ddde3",
-    "full_size_mb":  48.98
+  "version": "4.0.13",
+  "notes": "Tải trước hàng iPhone tiếp theo khi cuộn, chuẩn bị kết nối điều khiển và bổ sung thống kê FPS, phản hồi WDA. OpenAPI mặc định chỉ nhận kết nối từ máy chạy SangLink.",
+  "patch_url": "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v4.0.13/SangLink-Patch-v4.0.13.zip",
+  "patch_sha256": "93326fde38e658cb89771b8b51e46be9f7b5b1d56efc5747bf38e6eb7d75a0e8",
+  "patch_size_mb": 91.38,
+  "full_url": "https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v4.0.13/SangLink-Setup-v4.0.13.zip",
+  "full_sha256": "759a0d662503a7c07dd96f10ed8b4cd71e9bf86854fed4cf1190b7f51e45bd52",
+  "full_size_mb": 56.26
 }
