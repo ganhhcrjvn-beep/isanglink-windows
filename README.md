@@ -3,8 +3,11 @@
 **SangLink** là phần mềm chuyên dụng giúp quản lý, hiển thị màn hình và điều khiển đồng bộ dàn **iPhone (từ 1 đến 60+ thiết bị)** qua kết nối USB trên **Windows 10 / 11 (64-bit)**.
 
 - 🌐 **Trang chủ chính thức**: https://sanglink.com
-- 📦 **Phiên bản mới nhất**: `v3.8.81`
-- ⬇️ **Tải bản cài đặt Windows (.zip)**: [SangLink-Setup-v3.8.81.zip](https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v3.8.81/SangLink-Setup-v3.8.81.zip)
+- 📦 **Phiên bản mới nhất**: `v4.0.12` *(các bản cũ đã tạm ngừng tải để đảm bảo an toàn)*
+- ⬇️ **Tải bản cài đặt Windows (.exe)**: [SangLink-Setup-v4.0.12.exe](https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v4.0.12/SangLink-Setup-v4.0.12.exe)
+- ⬇️ **Tải bản nén bộ cài (.zip)**: [SangLink-Setup-v4.0.12.zip](https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v4.0.12/SangLink-Setup-v4.0.12.zip)
+- ⬇️ **Tải bản đóng gói trực tiếp (.zip)**: [SangLink-Windows-v4.0.12.zip](https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v4.0.12/SangLink-Windows-v4.0.12.zip)
+- 🍎 **Dành cho người dùng macOS**: [sanglink-macos](https://github.com/ganhhcrjvn-beep/sanglink-macos)
 
 ---
 
@@ -20,17 +23,17 @@
 
 ## Yêu cầu hệ thống
 
-- Hệ điều hành: **Windows 10 / Windows 11 (64-bit)**
+- Hệ điều hành: **Windows 10 / Windows 11 (64-bit)**.
 - Đã cài đặt **iTunes** (bản truyền thống từ Apple) hoặc **Apple Mobile Device Support** để Windows nhận driver USB iPhone.
 - Cáp USB chuẩn / Hub USB có nguồn phụ ổn định (khuyến nghị khi cắm từ 10 máy trở lên).
 
 ---
 
-## Hướng dẫn cài đặt
+## Hướng dẫn cài đặt trên Windows
 
-1. Tải tệp **[SangLink-Setup-v3.8.81.zip](https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v3.8.81/SangLink-Setup-v3.8.81.zip)** từ mục [Releases](https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/latest).
-2. Giải nén toàn bộ tệp `.zip` ra một thư mục.
-3. Chạy **`SangLink-Setup-v3.8.81.exe`** (hoặc **`Cai-Dat-SangLink.cmd`**) để hoàn tất cài đặt.
+1. Tải tệp **[SangLink-Setup-v4.0.12.exe](https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v4.0.12/SangLink-Setup-v4.0.12.exe)** (hoặc **[SangLink-Setup-v4.0.12.zip](https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/download/v4.0.12/SangLink-Setup-v4.0.12.zip)**) từ mục [Releases](https://github.com/ganhhcrjvn-beep/sanglink-windows/releases/latest).
+2. Nếu tải bản `.zip`, giải nén toàn bộ ra một thư mục.
+3. Chạy **`SangLink-Setup-v4.0.12.exe`** để hoàn tất cài đặt.
 4. Mở **SangLink**, cắm cáp iPhone và bấm **Tin cậy (Trust)** trên điện thoại.
 
 ---
@@ -52,4 +55,4 @@
 - Website: https://sanglink.com
 - Điều khoản sử dụng: https://sanglink.com/terms
 - Chính sách bảo mật: https://sanglink.com/privacy
-- Dành cho người dùng macOS: [sanglink-macos](https://github.com/ganhhcrjvn-beep/sanglink-macos)
+- Phiên bản macOS: [sanglink-macos](https://github.com/ganhhcrjvn-beep/sanglink-macos)
