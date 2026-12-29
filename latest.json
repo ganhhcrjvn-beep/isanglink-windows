@@ -1,10 +1,10 @@
 {
-  "version": "4.0.14",
-  "notes": "iSangLink Windows v4.0.14: Dong bo thuong hieu iSangLink toan he thong, tu dong nang cap tu SangLink len iSangLink va giu nguyen du lieu.",
-  "patch_url": "https://github.com/ganhhcrjvn-beep/isanglink-windows/releases/download/v4.0.14/iSangLink-Patch-v4.0.14.zip",
-  "patch_sha256": "6a65566cc22cca237944c02d088344305e38c3085a84771269bec12987a4ff98",
-  "patch_size_mb": 87.61,
-  "full_url": "https://github.com/ganhhcrjvn-beep/isanglink-windows/releases/download/v4.0.14/iSangLink-Setup-v4.0.14.zip",
-  "full_sha256": "23afa06b46da3b5cb75b7f6535d087715f4b33a67eca7e16c2a76b557a19ee4c",
+  "version": "4.0.15",
+  "notes": "iSangLink Windows v4.0.15: Dong bo thuong hieu iSangLink toan he thong, tu dong nang cap tu SangLink len iSangLink va giu nguyen du lieu.",
+  "patch_url": "https://github.com/ganhhcrjvn-beep/isanglink-windows/releases/download/v4.0.15/iSangLink-Patch-v4.0.15.zip",
+  "patch_sha256": "27c29c41450e936abbd7cf4cdced230685ea596b3bb61cc8a5a20c90f9cafcb8",
+  "patch_size_mb": 87.62,
+  "full_url": "https://github.com/ganhhcrjvn-beep/isanglink-windows/releases/download/v4.0.15/iSangLink-Setup-v4.0.15.zip",
+  "full_sha256": "0652e9b57f5d059b0d4bbccc40d52db355e75b26d60307f17ec71e4e5405453c",
   "full_size_mb": 52.37
 }
